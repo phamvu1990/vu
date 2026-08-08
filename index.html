@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Phạm Hoàng Anh Vũ</title>
+    <style>
+        :root {
+            --primary-color: #0056b3; /* Xanh dương đậm */
+            --secondary-color: #007bff; /* Xanh dương nhạt */
+            --text-color: #333333;
+            --bg-color: #ffffff; /* Trắng */
+            --bg-alt: #f0f8ff; /* Xanh dương rất nhạt cho nền */
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-color);
+            background-color: var(--bg-alt);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h2 { 
+            margin: 0; 
+            font-size: 1.3rem; 
+            font-weight: 600; 
+            letter-spacing: 2px;
+            color: #e0f0ff;
+        }
+
+        header h1 { 
+            margin: 1rem 0 0; 
+            font-size: 2.8rem; 
+            text-transform: uppercase; 
+        }
+
+        .profile-container {
+            margin-top: 1.5rem;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -3rem auto 3rem auto;
+            background: var(--bg-color);
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            position: relative;
+            z-index: 1;
+        }
+
+        section { 
+            margin-bottom: 2.5rem; 
+        }
+        
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            display: inline-block;
+        }
+
+        ul { 
+            padding-left: 20px; 
+            margin-top: 0.5rem;
+        }
+
+        li { 
+            margin-bottom: 0.8rem; 
+            text-align: justify;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .contact-info p { 
+            margin: 0; 
+            font-weight: 600; 
+            color: var(--primary-color);
+        }
+
+        .contact-info span { 
+            font-weight: normal; 
+            color: var(--text-color);
+        }
+
+        .item-block {
+            margin-bottom: 1.5rem;
+        }
+
+        .job-title, .edu-title { 
+            font-weight: bold; 
+            color: var(--secondary-color); 
+            font-size: 1.1rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .timeline { 
+            font-style: italic; 
+            color: #666; 
+            font-size: 0.9em; 
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .container { margin: -2rem 1rem 2rem 1rem; padding: 1.5rem; }
+            .contact-info { grid-template-columns: 1fr; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>KỸ SƯ NUÔI TRỒNG THỦY SẢN</h2>
+    <div class="profile-container">
+        <img src="https://i.postimg.cc/wvmcdTLq/image.png" alt="Phạm Hoàng Anh Vũ" class="profile-img">
+    </div>
+    <h1>Phạm Hoàng Anh Vũ</h1>
+</header>
+
+<div class="container">
+    <!-- 1. Thông tin cá nhân -->
+    <section id="thong-tin-ca-nhan">
+        <h3>Thông Tin Cá Nhân</h3>
+        <div class="contact-info">
+            <p>Họ và tên: <span>Phạm Hoàng Anh Vũ</span></p>
+            <p>Địa chỉ: <span>Tân Hạnh - Vĩnh Long</span></p>
+            <p>Email: <span>Vum0626007@gmail.com</span></p>
+            <p>Số điện thoại: <span>0373447209</span></p>
+        </div>
+    </section>
+
+    <!-- 2. Học vấn -->
+    <section id="hoc-van">
+        <h3>Học Vấn</h3>
+        <div class="item-block">
+            <p class="edu-title">Thạc sỹ: Chuyên ngành Nuôi Trồng Thủy sản - Đại học Cần Thơ</p>
+            <p class="timeline">Năm tốt nghiệp (dự kiến): 2026 | GPA hiện tại: 3.46/4.0 (chưa gồm điểm luận văn)</p>
+            <ul>
+                <li><strong>Luận văn tốt nghiệp:</strong> Nghiên cứu đặc điểm sinh học quần thể cá bống trứng (Eleotris melanosoma) phân bố ở trên sông Cần Thơ, thành phố Cần Thơ.</li>
+            </ul>
+        </div>
+        <div class="item-block">
+            <p class="edu-title">Đại học: Chuyên ngành Quản Lý Thủy sản - Đại học Cần Thơ</p>
+            <p class="timeline">Năm tốt nghiệp: 2024 | GPA: 3.21/4.0 (xếp hạng 3 toàn khóa)</p>
+            <ul>
+                <li><strong>Luận văn tốt nghiệp:</strong> Hiệu quả kinh tế và kỹ thuật của mô hình tôm-lúa luân canh ở tỉnh Bạc Liêu.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 3. Kỹ năng & Điểm mạnh/Hạn chế -->
+    <section id="ky-nang">
+        <h3>Kỹ Năng & Tố Chất</h3>
+        <ul>
+            <li><strong>Điểm mạnh:</strong> Có kinh nghiệm tham gia công tác Đoàn giai đoạn 2020–2024, rèn luyện được tinh thần trách nhiệm, tính kỷ luật và khả năng tổ chức hoạt động; Năng động, chủ động học hỏi và sẵn sàng đổi mới trong công việc; Biết lắng nghe góp ý, nhanh chóng điều chỉnh để hoàn thiện bản thân; Có tinh thần hợp tác và phối hợp tốt khi làm việc nhóm.</li>
+            <li><strong>Điểm hạn chế:</strong> Kinh nghiệm nghiên cứu thực nghiệm và triển khai ngoài thực tế còn đang trong quá trình tích lũy; tuy nhiên luôn chủ động học hỏi, tìm hiểu tài liệu và sẵn sàng tham gia dự án để nâng cao năng lực chuyên môn.</li>
+        </ul>
+    </section>
+
+    <!-- 4. Kinh nghiệm -->
+    <section id="kinh-nghiem">
+        <h3>Kinh Nghiệm Làm Việc</h3>
+        <ul>
+            <li><strong>Nhân viên kinh doanh (2024):</strong> Công ty TNHH VIBO.</li>
+            <li><strong>Học việc:</strong> Tại trại giống công ty TNHH VIBO.</li>
+            <li><strong>Học việc kỹ thuật - kinh doanh thị trường:</strong> Tại huyện Chợ Mới, tỉnh An Giang tại công ty TNHH VIBO.</li>
+            <li><strong>Tập huấn:</strong> Tham gia một số buổi tập huấn, huấn luyện tại công ty TNHH VIBO khi còn là sinh viên Trường Thủy Sản, Trường Đại học Cần Thơ.</li>
+        </ul>
+    </section>
+
+    <!-- 5. Mục tiêu nghề nghiệp -->
+    <section id="muc-tieu">
+        <h3>Mục Tiêu Nghề Nghiệp</h3>
+        <ul>
+            <li><strong>Ngắn hạn:</strong> Nắm vững đầy đủ nghiệp vụ quản lý nhân sự về Thủy sản tại doanh nghiệp, hoàn thành tốt công việc được giao.</li>
+            <li><strong>Dài hạn:</strong> Trở thành quản lý tổng hợp giỏi, góp phần tối ưu quản lý nhân sự và truyền thông doanh nghiệp.</li>
+        </ul>
+    </section>
+
+    <!-- Thông tin bổ sung (Thành tích, Bài báo, Hoạt động) -->
+    <section id="thanh-tich">
+        <h3>Thành Tích & Hoạt Động Khác</h3>
+        
+        <div class="item-block">
+            <p class="job-title">Bài Báo Khoa Học</p>
+            <ul>
+                <li>T. T. Nguyena, M. T. P. Leb, P. T. Dangc, L. X. Tran* Reproductive ecology and spawning migration of Eleotris melanosoma Bleeker, 1853 in the Mekong Delta, Vietnam. (đã gửi xuất bản tại nhà xuất bản Springer).</li>
+            </ul>
+        </div>
+
+        <div class="item-block">
+            <p class="job-title">Giải Thưởng</p>
+            <ul>
+                <li>Giấy khen Hiệu trưởng: Sinh viên tốt nghiệp loại giỏi toàn khóa 2020-2024.</li>
+                <li>Giấy khen Hiệu trưởng: Hoàn thành xuất sắc nhiệm vụ Công tác Đoàn và Phong trào Thanh niên trong trường học năm học 2022-2023.</li>
+                <li>Bằng khen Thành Đoàn & Trung ương Đoàn: Hoàn thành xuất sắc nhiệm vụ Công tác Đoàn và Phong trào Thanh niên trong trường học năm học 2023-2024.</li>
+                <li>Cùng nhiều giấy khen và bằng khen (≥15) Đoàn trường Thủy sản và Đoàn Đại học Cần Thơ.</li>
+            </ul>
+        </div>
+
+        <div class="item-block">
+            <p class="job-title">Công Tác Đoàn & Hoạt Động Tình Nguyện</p>
+            <ul>
+                <li><strong>Công tác Đoàn:</strong> Mảng truyền thông và quản lý đoàn viên, thanh niên.</li>
+                <li><strong>Hoạt động tình nguyện:</strong> Phối hợp tổ chức các chương trình trung thu và trao quà cho các học sinh năm 2022. Thực hiện các chương trình hướng tới lợi ích cộng đồng như: phát quà cho trẻ em mồ côi Mái ấm Thiên Ân, đến thăm hỏi và tặng quà các cụ già tại Trung tâm nuôi dưỡng người già không nơi nương tựa thành Phố Cần Thơ, phát cơm đêm cho mảnh đời khó khăn trên địa bàn Quận Ninh Kiều, Thành phố Cần Thơ...</li>
+            </ul>
+        </div>
+    </section>
+
+</div>
+</body>
+</html>
